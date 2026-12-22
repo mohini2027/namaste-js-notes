@@ -1,4 +1,4 @@
-# How exceution context is created
+# How execution context is created
 - When a JS program is ran, a global execution context is created.
 - The execution context is created in two phases.
      - Memory creation phase - JS will allocate memory to all the variables and functions.
